@@ -28,9 +28,9 @@ function NotificationDashboard() {
   return (
     <div
       style={{
-        maxWidth: "1000px",
+        maxWidth: "1100px",
         margin: "0 auto",
-        padding: "20px",
+        padding: "30px",
       }}
     >
       <h1
@@ -42,9 +42,25 @@ function NotificationDashboard() {
       >
         Campus Notification Portal
       </h1>
+      <p
+        style={{
+          textAlign: "center",
+          color: "#666",
+          marginBottom: "30px",
+        }}
+      >
+        Stay updated with placements, results and campus events
+      </p>
 
-      <Typography variant="h6" textAlign="center" sx={{ mb: 3 }}>
-        Total Notifications: {filteredNotifications.length}
+      <Typography
+        variant="h6"
+        sx={{
+          mb: 3,
+          fontWeight: "bold",
+          color: "#333",
+        }}
+      >
+        📢 Total Notifications: {filteredNotifications.length}
       </Typography>
 
       <FormControl fullWidth sx={{ mb: 3 }}>

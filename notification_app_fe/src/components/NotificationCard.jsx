@@ -11,12 +11,12 @@ function NotificationCard({ notification }) {
     <Card
       sx={{
         mb: 2,
-        borderRadius: 3,
+        borderRadius: 4,
         boxShadow: 4,
-        transition: "0.3s",
+        transition: "all 0.3s ease",
         "&:hover": {
-          transform: "translateY(-3px)",
-          boxShadow: 8,
+          transform: "translateY(-4px)",
+          boxShadow: 10,
         },
       }}
     >
@@ -29,12 +29,18 @@ function NotificationCard({ notification }) {
         >
           <Chip label={notification.Type} color={getColor()} />
 
-          <Typography variant="caption" color="text.secondary">
-            {notification.Timestamp}
+          <Typography variant="body2" color="text.secondary">
+            🕒 {notification.Timestamp}
           </Typography>
         </Stack>
 
-        <Typography variant="h6" fontWeight="bold">
+        <Typography
+          variant="h6"
+          sx={{
+            fontWeight: 600,
+            mb: 1,
+          }}
+        >
           {notification.Message}
         </Typography>
       </CardContent>
